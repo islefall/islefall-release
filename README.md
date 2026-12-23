@@ -2,6 +2,8 @@
 
 하늘과 바다, 땅에서 싸우고 기체를 키우는 게임이에요. 여기에는 설치 파일과 업데이트를 올려요.
 
+![연기 나는 함대 사이로 나는 전투기](images/fleet_battle.jpg)
+
 **[받기](https://github.com/islefall/islefall-release/releases/latest)** · [개인정보 처리방침](PRIVACY.md)
 
 ## 맥 (M1 이상)
